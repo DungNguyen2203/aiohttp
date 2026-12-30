@@ -1,0 +1,2 @@
+Fixed the type annotation of ``timeout`` on ``ClientSession._request()`` to accept
+``None``, matching ``_RequestOptions`` and the runtime behaviour -- by :user:`DungNguyen2203`.
